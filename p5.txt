@@ -1,0 +1,18 @@
+#break,continue,pass statement
+
+#p5
+
+for i in range(1,11):
+    if i==5:
+        print("breaking at",i)
+        break#continue#pass
+    print(i)
+
+num=1
+while num<=10:
+    if num==6:
+        print("loop stopped at",num)
+        break #continue#pass
+
+print(num)
+num+=1
